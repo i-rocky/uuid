@@ -32,6 +32,23 @@ uuidgen -n @dns -N 666f6f -x -m
 uuidgen -hdr
 ```
 
+## Install
+
+### Windows (Scoop)
+
+```powershell
+scoop bucket add rocky https://github.com/i-rocky/scoop-bucket
+scoop install uuidgen
+```
+
+### Manual (GitHub Releases)
+
+Download the archive for your platform from:
+
+`https://github.com/i-rocky/uuid/releases/latest`
+
+Then place `uuidgen` (`uuidgen.exe` on Windows) on your `PATH`.
+
 ## Build
 
 ```sh
