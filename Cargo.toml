@@ -1,0 +1,11 @@
+[package]
+name = "uuidgen"
+version = "0.1.0"
+edition = "2024"
+description = "uuidgen command for Windows with Linux/macOS-compatible flags"
+license = "MIT"
+repository = "https://github.com/i-rocky/uuid"
+
+[dependencies]
+hex = "0.4"
+uuid = { version = "1.15", features = ["v1", "v3", "v4", "v5"] }
