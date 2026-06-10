@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>uuidgen — cross-platform uuidgen in Rust</title>
 <meta name="description" content="uuidgen for Windows, Linux, and macOS in Rust with Linux/macOS-compatible command-line behavior. Random, time-based, and hash-based (MD5/SHA1) UUIDs in one small binary.">
+<script src="https://cdn.jsdelivr.net/npm/x-zsh@0.7/x-zsh.min.js"></script>
 <style>
 :root {
   --bg: #0d1117;
@@ -90,10 +91,19 @@ a { color: var(--accent); }
     <a class="btn primary" href="#install">Install</a>
     <a class="btn ghost" href="https://github.com/i-rocky/uuid">GitHub</a>
   </div>
-  <div class="term hero-term"><span class="dim">$</span> uuidgen
-<span class="fill">5b3349be-9bbd-4a74-8d0f-2cf2e5b6d3a1</span>
-<span class="dim">$</span> uuidgen -n @dns -N example.com -s
-<span class="fill">cfbff0d1-9375-5685-968c-48ce8b15ae17</span></div>
+  <div class="hero-term">
+  <x-zsh os="macos" height="280" loop loop-delay="3000">
+    cmd: uuidgen
+    5b3349be-9bbd-4a74-8d0f-2cf2e5b6d3a1
+    delay[800]:
+    note: hash-based UUIDs are deterministic — same namespace + name, same UUID
+    cmd: uuidgen -n @dns -N example.com -s
+    cfbff0d1-9375-5685-968c-48ce8b15ae17
+    delay[800]:
+    cmd: uuidgen -t
+    1ec9414c-232a-11ee-8c99-0242ac120002
+  </x-zsh>
+  </div>
 </header>
 
 <section class="wrap" id="why">
